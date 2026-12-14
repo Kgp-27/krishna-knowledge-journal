@@ -17,7 +17,7 @@ tags:
   - Global trade
 featuredImage: ../../assets/articles/first artcile.jpg
 publishDate: 2026-08-05
-updatedDate: 2026-10-25
+updatedDate: 2026-12-14
 editorialStatus: major
 updateReason: Improvement in content
 featured: false
