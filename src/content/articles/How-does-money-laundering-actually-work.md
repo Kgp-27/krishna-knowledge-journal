@@ -53,19 +53,17 @@ No physical cash crossed the US–Mexico or China–US border in either leg. Ins
 
 Have you heard about Drug cartels of Mexico? For example, Sinaloa cartel, Tijuana cartel. These are the huge illegal business empires, for them moving money is not as easy and their biggest market is the world’s biggest economy, The USA. 
 
-# Trading the Imbalances 
+# Trading the Imbalances
 
 A two-way ledger rarely balances cleanly on its own. After those transactions, Broker B holds USD 1 million in the United States, Broker A holds yuan in China, and Broker C has paid out value in Mexico. Left unaddressed, brokers end up with lopsided cash positions and unsettled debts between one another.
 
 One common way networks clear these imbalances is **trade**- *The Global trade.* When illicit motives enter, **trade-based money laundering (TBML)** through invoice manipulation. Let me explain.
 
 - **Under-invoicing:** Suppose a trading entity linked to Broker A in China exports electronics to a trading entity linked to Broker C in Mexico. If goods worth USD 2 million are shipped or cleared at an officially declared invoice value of USD 1 million, only USD 1 million may be documented on the formal customs/banking invoice, while the remaining value is settled outside standard banking rails or netted against prior obligations between the parties.  
+- **Over-invoicing:** Conversely, inflates invoice prices to shift value across borders under the cover of legitimate trade. Like above a trading entity linked to Broker C in Mexico exports electronics to a trading entity linked to Broker A in China. If goods are worth USD 1 million are shipped or cleared at an official declared invoice value of USD 2 million. This is how remaining value is settled.
+- **Commodity and illicit supply chains:** In higher-risk or criminal networks, value settlement can also tie into physical commodities for e.g. ranging from scrap metal and gold to contraband or restricted wildlife products. Where smuggling or misdeclared shipments mask how funds were generated and cleared.
 
-- **Over-invoicing:** Conversely, inflates invoice prices to shift value across borders under the cover of legitimate trade. Like above a trading entity linked to Broker C in Mexico exports electronics to a trading entity linked to Broker A in China. If good are worth USD 1 million are shipped or cleared at an official declared invoice value of USD 2 million. This is how remaining value is settled.
-
--  **Commodity and illicit supply chains:** In higher-risk or criminal networks, value settlement can also tie into physical commodities for e.g. ranging from scrap metal and gold to contraband or restricted wildlife products. Where smuggling or mis declared shipments mask how funds were generated and cleared.
-
-They might be involved in other illegal trade of wildlife or endangered species like seahorses (in Chinese medicine seahorse wine is popular tonic) or Totoaba (Swim bladder of Totoaba is highly valued in traditional Chinese medicine). They will export this into Chinese market through various means and settle the accounts. 
+They might be involved in other illegal trade of wildlife or endangered species like seahorses (in Chinese medicine seahorse wine is popular tonic) or Totoaba (Swim bladder of Totoaba is highly valued in traditional Chinese medicine). They will export this into the Chinese market through various means and settle the accounts. 
 
 In practice, brokers rarely rely on a single neat trade deal. Real-world networks net dozens or hundreds of domestic inflows and outflows across multiple jurisdictions, using commercial invoices, cash couriers, and commodity shipments to keep running balances manageable.
 
